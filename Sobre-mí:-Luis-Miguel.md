@@ -8,3 +8,10 @@ Acabé bachillerato en 2019 y desde entonces estudio Ingeniería Robótica Softw
 #### Mis intereses
 
 Siempre he sido un friki. Me gustan los juegos, los robotitos y programar, pero los sábados también me tomo mis copichuelas y disfruto con mis amigos. ¡Larga vida al robot pone-cubatas!
+
+### Sobre esta Wiki
+
+En esta wiki iré documentando todo el trabajo durante el año de la asignatura de Mecatrónica. Encontrarás bocetos, robots, pruebas. Quizás alguna vez subiré algo útil.
+
+La wiki irá mostrando trabajo documentado con código. Todos los archivos referenciados se encontrarán en los diferentes directorios del repositorio.
+
