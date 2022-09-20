@@ -1,5 +1,5 @@
 ### Sobre mí
-Hola! Soy Luis Miguel. Tengo 21 años y de pequeño me gustaba abrir las cosas viejas de mis padres para ver qué tenían dentro. De ahí me interesé por los robots y a día de hoy soy un **cacharrero de manual**. <img align="left" width="100" height="100" src="http://www.fillmurray.com/100/100">
+Hola! Soy Luis Miguel. Tengo 21 años y de pequeño me gustaba abrir las cosas viejas de mis padres para ver qué tenían dentro. De ahí me interesé por los robots y a día de hoy soy un **cacharrero de manual**.
 
 
 #### Estudios y empleo
