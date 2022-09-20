@@ -12,6 +12,7 @@ Siempre he sido un friki. Me gustan los juegos, los robotitos y programar, pero 
 #### Redes y contacto
 
 [Twitter](https://twitter.com/chuismiguel)
+Correo Electrónico: luismiatm15@gmail.com
 
 ### Sobre esta Wiki
 
