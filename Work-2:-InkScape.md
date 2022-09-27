@@ -15,3 +15,9 @@ Para entender InkScape necesitamos entender las imágenes vectoriales: **NO** so
 ```
 
 En este fichero se distinguen diferentes parámetros. Es una manera simple de dibujar un círculo. Podemos cambiar la posición del centro, el color o el radio siendo programadores. Pero esto es un poco aburrido. Pasemos directamente al barro, a dibujar.
+
+## InkScape: Primeras pruebas.
+
+Gracias a lo que hemos aprendido en clase, sabemos hacer líneas, curvadas y que al conectarlas se rellena. Este fichero SVG lo he creado a base de probar diferentes formas abstractas utilizando esta herramienta. En alguna otra carrera, se consideraria arte abstracto. Inicialmente era un circuito, se me fue de las manos y me dejé llevar.
+
+[](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/3-inkscape/circuito.svg)
