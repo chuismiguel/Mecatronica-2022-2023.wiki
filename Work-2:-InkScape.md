@@ -20,4 +20,4 @@ En este fichero se distinguen diferentes parámetros. Es una manera simple de di
 
 Gracias a lo que hemos aprendido en clase, sabemos hacer líneas, curvadas y que al conectarlas se rellena. Este fichero SVG lo he creado a base de probar diferentes formas abstractas utilizando esta herramienta. En alguna otra carrera, se consideraria arte abstracto. Inicialmente era un circuito, se me fue de las manos y me dejé llevar.
 
-[](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/3-inkscape/circuito.svg)
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/3-inkscape/circuito.svg)
