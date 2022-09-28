@@ -1,0 +1,1 @@
+En esta página de la wiki veremos algunas cosas frikis que hago por casa y que tienen que ver con la asignatura, al igual que ayudarán en la realización del proyecto.
