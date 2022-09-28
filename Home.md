@@ -1,1 +1,4 @@
-Welcome to the Mecatronica-2022-2023 wiki!
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/eva.png)
+Bienvenido a mi bitácora personal de la asignatura Mecatrónica 2022-2023. En esta wiki se documentará el trabajo realizado durante el año para aprender los conceptos tutelados en esta asignatura.
+
+_Qué formal me ha quedado esto_
