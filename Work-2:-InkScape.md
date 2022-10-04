@@ -21,3 +21,9 @@ En este fichero se distinguen diferentes parámetros. Es una manera simple de di
 Gracias a lo que hemos aprendido en clase, sabemos hacer líneas, curvadas y que al conectarlas se rellena. Este fichero SVG lo he creado a base de probar diferentes formas abstractas utilizando esta herramienta. En alguna otra carrera, se consideraria arte abstracto. Inicialmente era un circuito, se me fue de las manos y me dejé llevar.
 
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/3-inkscape/circuito.svg)
+
+## Dibujando Circuitos.
+
+Para practicar el uso de las líneas, he creado varios circuitos. Para ello, simplemente creaba un círculo y utilizando la herramienta de añadir nodos, iba añadiendo diferentes nodos para darle más y más detalle a los circuitos. He elegido dos de mis circuitos favoritos como buen frikifan de la F1: Mónaco y Spa. El resultado es el siguiente:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/3-inkscape/tracks.svg)
