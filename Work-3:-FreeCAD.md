@@ -149,8 +149,9 @@ Aprovechando que tengo una impresora 3D en casa, creo que estaría chulo imprimi
 
 Con el software OctoPrint realizamos la impresión y tras 45 minutos, el resultado es el siguiente:
 
+![image](https://user-images.githubusercontent.com/78983070/195848775-c7753732-62d2-4d35-8a4e-9b7ff745a4a2.png)
 
-
+Happy printing!
 
 
 
