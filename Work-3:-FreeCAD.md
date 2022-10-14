@@ -16,12 +16,12 @@ Este reto nos ayuda a manejarnos con las vistas de FreeCAD. Se proponía cargar 
 
 * Vista axonométrica
 Para esta vista utilizaremos el cubo y girando con el ratón, clickaremos en la esquina que une las tres caras delanteras del cubo:
-[!](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/freecad-reto-1-1.png?raw=true)
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/freecad-reto-1-1.png?raw=true)
 
 * Vista frontal
 Para esta vista simplemente haremos click en la cara frontal del cubo.
-[!](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/freecad-reto-1-2.png?raw=true)
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/freecad-reto-1-2.png?raw=true)
 
 * Vista superior
 Mismo procedimiento pero pulsando la cara superior del cubo.
-[!](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/freecad-reto-1-3.png?raw=true)
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/freecad-reto-1-3.png?raw=true)
