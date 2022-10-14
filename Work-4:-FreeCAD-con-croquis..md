@@ -13,3 +13,30 @@ Primero, necesitaremos hacer la moneda y el corazón en SVG. Utilizamos Inkscape
 Exportándolo a FreeCAD, podemos utilizar las herramientas de extrusión para ambos paths generados y crear dos piezas sólidas. Después, aplicamos una operación de resta del corazon a la ficha cilíndrica y el resultado es el siguiente:
 
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-1-1.png)
+
+### Reto 2: Cabeza de robot
+
+Primero, abrimos el sketcher y dibujaremos la cabeza del robot en el plano XY. Utilizando las herramientas de rectángulo y circunferencia creamos el contorno, la boca y los ojos. En este ejercicio no tenemos especificaciones de tamaños ni posiciones, por lo que la única restricción aplicada es la que coloca la cara del robot en el centro de los ejes:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-2-2.png)
+
+Tras cambiar al menú parts y extruir, obtenemos el siguiente resultado:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-2-1.png)
+
+### Reto 3: Pieza de mecano
+
+Esta pieza de mecano ya la diseñamos en [uno de los retos anteriores](https://github.com/chuismiguel/Mecatronica-2022-2023/wiki/Work-3:-FreeCAD#reto-3-pieza-de-mecano), pero ahora debemos utilizar los croquis que, en mi opinión, facilitan mucho la creación de este tipo de piezas.
+
+Primero, crearemos el boceto. En este las dimensiones sí son importantes, por lo que utilizaremos restricciones de todo tipo: tamaño, distancia, simetría, circunferencia...
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-3-2.png)
+
+Como apreciamos en la imagen, realizamos restricciones de tamaño horizontal y vertical para el rectángulo. Una vez creada la primera circunferencia, la colocaremos en el centro del croquis, que también es el centro de la pieza gracias a la restricción de simetría. Hacemos su diámetro 3.3mm y la duplicamos cuatro veces a lo largo del mismo eje. Con restricciones de distancia las separamos 10cm entre ellas.
+
+Ahora, pasamos al menú parts y extruimos, obteniendo el siguiente resultado:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-3-1.png)
+
+
+
