@@ -8,7 +8,7 @@ Tras familiarizarme con el programa y sus vistas, cree mi primer objeto, muy sim
 
 ## Retos propuestos
 
-Para continuar practicando vamos a realizar los retos propuestos en la [wiki de la asignatura].(https://github.com/myTeachingURJC/Mecatronica/wiki/L3:-Dise%C3%B1o-3D.-FreeCAD#a-practicar)
+Para continuar practicando vamos a realizar los retos propuestos en la [wiki de la asignatura](https://github.com/myTeachingURJC/Mecatronica/wiki/L3:-Dise%C3%B1o-3D.-FreeCAD#a-practicar).
 
 ### Reto 1: Vistas
 
