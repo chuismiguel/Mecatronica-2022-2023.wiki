@@ -8,8 +8,8 @@ De igual manera que con la geometría constructiva, vamos a trabajar los retos d
 
 Primero, necesitaremos hacer la moneda y el corazón en SVG. Utilizamos Inkscape para dibujarlo. Con la herramienta círculo creamos la moneda, y con la pluma de curvas de Bezier, el corazón. Una vez tenemos los nodos de la parte del corazon, podemos utilizar las herramientas de nodos para suavizar los nodos seleccionados. El resultado es el siguiente:
 
-![](wiki-images/croquis-reto-1-1.png)
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-1-1.png)
 
 Exportándolo a FreeCAD, podemos utilizar las herramientas de extrusión para ambos paths generados y crear dos piezas sólidas. Después, aplicamos una operación de resta del corazon a la ficha cilíndrica y el resultado es el siguiente:
 
-![](wiki-images/croquis-reto-1-2.png)
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-1-2.png)
