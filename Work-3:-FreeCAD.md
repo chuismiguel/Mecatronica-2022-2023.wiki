@@ -145,7 +145,9 @@ Para eliminarlo, utilizamos un cilindro mayor colocado a ras de la ficha y hacem
 
 Aprovechando que tengo una impresora 3D en casa, creo que estaría chulo imprimir esta ultima ficha que hemos realizado. Para ello, utilizamos la opción exportar de FreeCAD y lo exportamos a STL, fichero imprimible que podemos utilizar en el slicer CURA:
 
+![image](https://user-images.githubusercontent.com/78983070/195839225-b5e2c815-cad2-4778-be14-c6b63fbd4690.png)
 
+Con el software OctoPrint realizamos la impresión y tras 45 minutos, el resultado es el siguiente:
 
 
 
