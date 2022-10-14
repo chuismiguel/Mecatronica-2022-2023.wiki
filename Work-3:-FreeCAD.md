@@ -36,7 +36,7 @@ Mismo procedimiento pero pulsando la cara superior del cubo.
 
 Este ejercicio nos ayuda a familiarizarnos con las rotaciones y translaciones. Pulsando click derecho en un objeto y utilizando la herramienta transformar podemos variar tanto su posición como su rotación en cualquiera de los tres ejes. Utilizando esa herramienta hemos colocado los objetos de referencia en la posición indicada:
 
-![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/freecad-reto-2-1png)
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/freecad-reto2-1png)
 
 ### Reto 3: Pieza de mecano.
 
