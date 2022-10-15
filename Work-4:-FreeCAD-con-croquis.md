@@ -101,6 +101,13 @@ Y aplicando una técnica igual al del agujero del tornillo podemos crear el huec
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-6-1.png)
 
 
+### Impresión 3D del soporte de tornillo.
+
+De igual manera que hicimos con los retos de FreeCAD con geometría constructiva, vamos a imprimir la última pieza que hemos diseñado y probar si sus medidas son acordes a los de un tornillo y tuerca de métrica 4. Primero, lo añadimos al software de impresión 3D Cura:
+
+![image](https://user-images.githubusercontent.com/78983070/195983281-85b4a98d-1530-40c8-bd78-9bb055936681.png)
+
+Y tras 25 minutos de impresión, el resultado es el siguiente:
 
 
 
