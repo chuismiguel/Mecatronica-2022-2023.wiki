@@ -68,7 +68,7 @@ Para conseguir el cuerpo completo alrededor del eje Z ha sido algo más complica
 
 podemos utilizar la herramienta revolute en el panel superior para crear la siguiente figura:
 
-![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-5-3.png)
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-5-1.png)
 
 
 
