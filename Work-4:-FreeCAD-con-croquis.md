@@ -109,9 +109,11 @@ De igual manera que hicimos con los retos de FreeCAD con geometría constructiva
 
 Y tras 25 minutos de impresión, el resultado es el siguiente:
 
+![WhatsApp Image 2022-10-15 at 14 33 16 (1)](https://user-images.githubusercontent.com/78983070/195986616-b36fff4c-3665-4b7f-a9fa-22e26011aacd.jpeg)
 
+En esta foto vemos como la tuerca ha entrado perfectamente. Aquí lo vemos con el tornillo de 12mm incrustado:
 
-
+![WhatsApp Image 2022-10-15 at 14 33 16](https://user-images.githubusercontent.com/78983070/195986636-2b58f78c-0322-4108-8d5a-3d5d93eb60c1.jpeg)
 
 
 
