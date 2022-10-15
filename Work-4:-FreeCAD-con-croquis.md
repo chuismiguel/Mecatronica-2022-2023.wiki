@@ -70,6 +70,42 @@ podemos utilizar la herramienta revolute en el panel superior para crear la sigu
 
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-5-1.png)
 
+### Reto 6: Tope con tornillo y tuerca
+
+Para esta pieza deberemos seguir varios pasos, realizar varios croquis y extrusiones junto con cortes. Primero, creamos el croquis para la base con el agujero central, aplicando las restricciones y medidas necesarias:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-6-7.png)
+
+Procedemos a extruirla:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-6-6.png)
+
+En la imagen anterior vemos como hemos seleccionado la cara donde vamos a hacer el agujero. De esta manera, al hacer un croquis, podemos utilizar como plano la cara de la figura, asegurándonos de que la circunferencia se realizará exactamente en el sitio donde la deseamos. Creamos las restricciones indicadas:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-6-5.png)
+
+Y extruimos un cilindro hacia el centro de la pieza, para despues realizar la operación de corte:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-6-4.png)
+
+Una vez hemos extruido el cilindro, cortamos:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-6-3.png)
+
+Ahora, de nuevo seleccionaremos la cara superior de la pieza para poder crear el agujero de la tuerca en el sitio que lo necesitamos. Para restringir esta pieza hemos tenido que usar únicamente restricciones de distancia, ya que no funcionaba con restricciones de simetría alrededor de un eje. Creamos el rectángulo con las dimensiones adecuadas y lo separamos del centro de la pieza. Para realizar la simetría, hacemos que la distancia al eje desde uno de sus lados sea igual a la mitad de la longitud del bloque:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-6-2.png)
+
+Y aplicando una técnica igual al del agujero del tornillo podemos crear el hueco de la tuerca. Como la tuerca va a estar incrustada ahi, es importante que la extrusión no sea mayor de 10mm, ya que crearía un agujero. El resultado de la pieza completa ha sido el siguiente:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-6-1.png)
+
+
+
+
+
+
+
 
 
 
