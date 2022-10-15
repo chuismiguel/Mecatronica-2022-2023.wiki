@@ -38,5 +38,19 @@ Ahora, pasamos al menú parts y extruimos, obteniendo el siguiente resultado:
 
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-3-1.png)
 
+### Reto 4: Soporte para móvil.
+
+Para crear esta pieza hemos tenido que crear un sketch en el plano yz, ya que realizaremos la extrusión lateral. Para construir la figura, hemos utilizado la herramienta **polilínea**, y hemos realizado poco a poco el dibujo a mano alzada de lo requerido. Utilizando restricciones (simetría y distancia, prinipalmente) hemos colocado la figura de tal manera:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-4-3.png)
+
+Añadiendo la última restricción de distancia para la altura de la pieza:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-4-2.png)
+
+Y finalmente, cambiando al banco de trabajo **parts** y extruyendo:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-4-1.png)
+
 
 
