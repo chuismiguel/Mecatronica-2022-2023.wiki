@@ -52,5 +52,25 @@ Y finalmente, cambiando al banco de trabajo **parts** y extruyendo:
 
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-4-1.png)
 
+### Reto 5: Ficha.
+
+Para generar esta pieza, primero hemos creado el boceto en el plano XZ con las medidas especificadas. Hemos creado las líneas:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-5-3.png)
+
+Para después ajustarlas usando restricciones de distancia, radio y de coincidencia:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-5-2.png)
+
+Para conseguir el cuerpo completo alrededor del eje Z ha sido algo más complicado. Hemos tenido que utilizar la tool **Part Designer**, ya que esta incluye la herramienta revolución, que permite generar un cuerpo sólido a partir de un sketch girándolo y extruyéndolo sobre un eje. Para usar este banco de trabajo hemos tenido que crear un cuerpo activo, _body_, en el cual hemos arrastrado dentro el sketch para que perteneciera a él. Simplemente seleccionando el sketch en el menú lateral:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-5-menu.png)
+
+podemos utilizar la herramienta revolute en el panel superior para crear la siguiente figura:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-5-3.png)
+
+
+
 
 
