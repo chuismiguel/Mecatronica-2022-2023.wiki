@@ -1,10 +1,10 @@
 En FreeCAD tenemos la oportunidad de dibujar croquis en 2D y realizar extrusiones para generar objetos en 3D. Este verano he estado intentando iniciarme en el diseño 3D con Fusion360 y esta es la manera en la que funciona, por lo que será interesante aprender a utilizar esta herramienta en FreeCAD.
 
-## Retos propuestos
+# Retos propuestos
 
 De igual manera que con la geometría constructiva, vamos a trabajar los retos de la asignatura para coger soltura con esta herramienta.
 
-### Reto 1: Moneda Corazón SVG
+## Reto 1: Moneda Corazón SVG
 
 Primero, necesitaremos hacer la moneda y el corazón en SVG. Utilizamos Inkscape para dibujarlo. Con la herramienta círculo creamos la moneda, y con la pluma de curvas de Bezier, el corazón. Una vez tenemos los nodos de la parte del corazon, podemos utilizar las herramientas de nodos para suavizar los nodos seleccionados. El resultado es el siguiente:
 
@@ -14,7 +14,7 @@ Exportándolo a FreeCAD, podemos utilizar las herramientas de extrusión para am
 
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-1-1.png)
 
-### Reto 2: Cabeza de robot
+## Reto 2: Cabeza de robot
 
 Primero, abrimos el sketcher y dibujaremos la cabeza del robot en el plano XY. Utilizando las herramientas de rectángulo y circunferencia creamos el contorno, la boca y los ojos. En este ejercicio no tenemos especificaciones de tamaños ni posiciones, por lo que la única restricción aplicada es la que coloca la cara del robot en el centro de los ejes:
 
@@ -24,7 +24,7 @@ Tras cambiar al menú parts y extruir, obtenemos el siguiente resultado:
 
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-2-1.png)
 
-### Reto 3: Pieza de mecano
+## Reto 3: Pieza de mecano
 
 Esta pieza de mecano ya la diseñamos en [uno de los retos anteriores](https://github.com/chuismiguel/Mecatronica-2022-2023/wiki/Work-3:-FreeCAD#reto-3-pieza-de-mecano), pero ahora debemos utilizar los croquis que, en mi opinión, facilitan mucho la creación de este tipo de piezas.
 
@@ -38,7 +38,7 @@ Ahora, pasamos al menú parts y extruimos, obteniendo el siguiente resultado:
 
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-3-1.png)
 
-### Reto 4: Soporte para móvil.
+## Reto 4: Soporte para móvil.
 
 Para crear esta pieza hemos tenido que crear un sketch en el plano yz, ya que realizaremos la extrusión lateral. Para construir la figura, hemos utilizado la herramienta **polilínea**, y hemos realizado poco a poco el dibujo a mano alzada de lo requerido. Utilizando restricciones (simetría y distancia, prinipalmente) hemos colocado la figura de tal manera:
 
@@ -52,7 +52,7 @@ Y finalmente, cambiando al banco de trabajo **parts** y extruyendo:
 
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-4-1.png)
 
-### Reto 5: Ficha.
+## Reto 5: Ficha.
 
 Para generar esta pieza, primero hemos creado el boceto en el plano XZ con las medidas especificadas. Hemos creado las líneas:
 
@@ -70,7 +70,7 @@ podemos utilizar la herramienta revolute en el panel superior para crear la sigu
 
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-5-1.png)
 
-### Reto 6: Tope con tornillo y tuerca
+## Reto 6: Tope con tornillo y tuerca
 
 Para esta pieza deberemos seguir varios pasos, realizar varios croquis y extrusiones junto con cortes. Primero, creamos el croquis para la base con el agujero central, aplicando las restricciones y medidas necesarias:
 
@@ -100,7 +100,6 @@ Y aplicando una técnica igual al del agujero del tornillo podemos crear el huec
 
 ![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/croquis-reto-6-1.png)
 
-
 ### Impresión 3D del soporte de tornillo.
 
 De igual manera que hicimos con los retos de FreeCAD con geometría constructiva, vamos a imprimir la última pieza que hemos diseñado y probar si sus medidas son acordes a los de un tornillo y tuerca de métrica 4. Primero, lo añadimos al software de impresión 3D Cura:
@@ -115,7 +114,7 @@ En esta foto vemos como la tuerca ha entrado perfectamente. Aquí lo vemos con e
 
 ![WhatsApp Image 2022-10-15 at 14 33 16](https://user-images.githubusercontent.com/78983070/195986636-2b58f78c-0322-4108-8d5a-3d5d93eb60c1.jpeg)
 
-## Trabajo personal
+# Trabajo personal
 
 En este apartado veremos trabajo realizado con FreeCAD que no tiene nada que ver con los retos de la asignatura.
 
