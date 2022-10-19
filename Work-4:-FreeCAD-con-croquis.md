@@ -124,7 +124,7 @@ Mi madre me pidió hace tiempo que le imprimiera en 3D una caja para guardar su 
 
 Lo primero era obtener las dimensiones de una baraja de cartas. Como este proyecto lo hice en clase y no tenía cartas a mano, busqué en internet las dimensiones. Lo más parecido que encontré fueron unas dimensiones en una tienda donde se vendía la baraja:
 
-![Screenshot from 2022-10-18 13-58-19](https://user-images.githubusercontent.com/78983070/196640613-4edc9ba3-6c9e-43cc-b9d8-cc65c28eefb2.png)
+![Screenshot from 2022-10-19 10-37-26](https://user-images.githubusercontent.com/78983070/196651785-455db352-1212-426d-9d0d-7257de1c5886.png)
 
 La idea de diseño era hacer una base donde se apoyaran las cartas y tuviera soportes en las esquinas para poder cerrarla usando una tapa.
 
