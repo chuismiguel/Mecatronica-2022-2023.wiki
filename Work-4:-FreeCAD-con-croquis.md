@@ -115,6 +115,81 @@ En esta foto vemos como la tuerca ha entrado perfectamente. Aquí lo vemos con e
 
 ![WhatsApp Image 2022-10-15 at 14 33 16](https://user-images.githubusercontent.com/78983070/195986636-2b58f78c-0322-4108-8d5a-3d5d93eb60c1.jpeg)
 
+## Trabajo personal
+
+En este apartado veremos trabajo realizado con FreeCAD que no tiene nada que ver con los retos de la asignatura.
+
+## Caja para baraja de naipes
+
+Mi madre me pidió hace tiempo que le imprimiera en 3D una caja para guardar su baraja de cartas de naipes, así que me puse a buscar por sitios como [thingiverse](https://www.thingiverse.com/) pero no encontré nada adecuado. Los conocimientos de diseño 3D que tenía antes no eran lo suficientemente amplios como para hacer algo chulo. Ahora con FreeCAD he podido diseñar algo decente que más tarde veremos impreso en 3D.
+
+Lo primero era obtener las dimensiones de una baraja de cartas. Como este proyecto lo hice en clase y no tenía cartas a mano, busqué en internet las dimensiones. Lo más parecido que encontré fueron unas dimensiones en una tienda donde se vendía la baraja:
+
+![Screenshot from 2022-10-18 13-58-19](https://user-images.githubusercontent.com/78983070/196640613-4edc9ba3-6c9e-43cc-b9d8-cc65c28eefb2.png)
+
+La idea de diseño era hacer una base donde se apoyaran las cartas y tuviera soportes en las esquinas para poder cerrarla usando una tapa.
+
+Me ajusté a las dimensiones para comenzar a diseñar. Primero, simplemente extruí un rectángulo de un tamaño un pelín superior al de la baraja de cartas, para que no entrara justo, y con un grosor fino para que hiciera de base. Una vez extruida, seleccioné la cara superior donde iban a ir apoyados los soportes de la tapa superior y comencé a diseñarlos:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/caja-naipes-1.png)
+
+Utilizando restricciones de distancia, paralelismo, perpendicularidad e igualdad me aseguré de que la pieza estaba sólo restringida en los grados de libertad de movimiento para poder moverlo y colocarlo en la posición deseada:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/caja-naipes-2.png)
+
+Para poder ajustarlo a la esquina, pero dejar un pequeño espacio para que entrara la tapa, tuve que usar alguna triquiñuela. Como no es posible aplicar restricciones sobre los puntos de una cara extruida, tuve que crear diferentes puntos, colocados sobre los ejes, y restringiéndolos con distancias iguales a la mitad de la altura y anchura de la caja para poder utilizarlos como guía asegurándome así que estos se colocaban en el borde. Una vez creados, simplemente hice que la distancia desde esos puntos hasta la esquina fuera de 30mm (la mitad de la anchura de la caja es de 32'5mm) y de 47'5mm (la mitad de la altura era 50mm). Dejando esos 2'5mm de distancia al borde podremos asegurarnos de que la tapa encaja justo en ese hueco para cerrar la caja correctamente. Con estas restricciones, el croquis del tope queda totalmente restringido:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/caja-naipes-4.png)
+
+Para extruir el tamaño de los topes, busqué en internet el tamaño de un paquete de barajas de naipes. Conociendo la altura del paquete, más o menos es igual a la altura de la baraja de cartas sumándole el espesor que tenga el embalaje. En este [paquete que encontré en amazon](https://www.amazon.es/Fournier-Baraja-Espa%C3%B1ola-multicolor-F20992/dp/B0093I67FW), las cartas venían envueltas en un ligero plástico, por lo que tomé la altura del paquete como la altura total de la baraja de cartas.
+
+![Screenshot from 2022-10-19 10-48-36](https://user-images.githubusercontent.com/78983070/196643361-b1a17bb2-d26b-4e7f-b306-bf96922099e2.png)
+
+Una vez extruidas, las multipliqué por 3 y así teníamos las esquinas. Utilizando las herramientas de translación y rotación, coloqué cada una en su posición:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/caja-naipes-5.png)
+
+Para crear la tapa superior, lo hice de la misma manera. Esta vez, en vez de extruir una capa fina y colocar topes, extruí un bloque de las dimensiones de la baraja de cartas: ‎6.2 x 0.7 x 9.6 cm (en mi caso 65mm x 10mm x 100mm para tener algo de holgura). Una vez tenía este bloque, utilicé la herramienta **espesor** del bloque de trabajo Parts, que se encarga de vaciar un sólido y dejar como anchura el parámetro que le indiques: 
+
+![Screenshot from 2022-10-19 11-09-44](https://user-images.githubusercontent.com/78983070/196648735-b3a773dd-0059-4726-9a1e-5e65e9a92cd5.png)
+
+Una vez creada la tapa, creé un sketch de una circunferencia para después extruirla y crear un pequeño agujero, donde poder meter el dedo para levantar la tapa:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/caja-naipes-6.png)
+
+Extruyéndolo de manera simétrica 10mm para los dos lados y realizando una operación de corte, el resultado fue el siguiente:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/caja-naipes-7.png)
+
+Colocando la caja sobre la base que habíamos puesto podemos ver el pequeño espacio que queda entre el tope y la caja, que permitirá que ajuste correctamente:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/caja-naipes-8.png)
+
+La tapa parecía algo sosa, por lo que decidí hacer un patrón en la parte superior para que se pudieran ver las cartas desde fuera. Utilicé un boceto, de igual manera que en el apartado anterior, creé puntos de referencia utilizando las dimensiones de la tapa. Basándome en esas dimensiones, creé el siguiente diseño para la tapa:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/caja-naipes-9.png)
+
+El problema es que para poder extruirlo, necesitaba que el dibujo fueran solo perímetros exteriores e interiores. Como el hueco que se iba a quedar dibujado en la caja eran los cuatro triángulos que aparecen por fuera de la equis, utilicé la herramienta **recortar arista** del banco de trabajo Sketch para poder eliminar las aristas que definían el dibujo y quedarme solo con los polígonos. El resultado fue el siguiente:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/caja-naipes-10.png)
+
+Tras realizar la extrusión y algunos cuantos cambios en las dimensiones para ajustar mejor a la baraja, este fue el resultado final:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/caja-naipes-11.png)
+
+Que colocados uno encima del otro forman el siguiente patrón:
+
+![](https://github.com/chuismiguel/Mecatronica-2022-2023/blob/main/wiki-images/mount.gif)
+
+### Impresión en 3D.
+
+Ahora tocaba valorar de verdad si el resultado del diseño es correcto. Tocaba imprimir las piezas.
+
+
+
+
+
+
 
 
 
