@@ -184,6 +184,19 @@ Que colocados uno encima del otro forman el siguiente patrón:
 
 Ahora tocaba valorar de verdad si el resultado del diseño es correcto. Tocaba imprimir las piezas.
 
+Tras unas horitas, estos fueron los primeros resultados:
+
+![image](https://user-images.githubusercontent.com/78983070/197063262-8bfa351e-86b7-494e-a4c0-8830a70d8229.png)
+![image](https://user-images.githubusercontent.com/78983070/197063283-4e9cac01-abf1-47f5-991f-b3c80f7fcbab.png)
+
+Como podemos ver, la caja quedó demasiado pequeña :(. No todo iban a ser siempre éxitos a la primera. Para arreglarlo, primero me fijé que los topes de la caja quedaron algo pequeños así que los extruí 10mm en vez de 7. El problema del tamaño de la caja tenía fácil solución. Para no tener que cambiar y ajustar de nuevo todos los sketchs (sobre todo el de la tapa superior, que tenía algún grado de libertad de movimiento y no quedaría cuadrado correctamente), decidí simplemente aumentar el tamaño del objeto en el slicer Cura. Pasé de un 100% a un 105%. De esta manera, la caja es un poquito más grande y veremos si así caben las cartas. Imprimimos y...
+
+![image](https://user-images.githubusercontent.com/78983070/197063702-4419bab8-afd0-4740-a004-13ccfab77198.png)
+![image](https://user-images.githubusercontent.com/78983070/197063724-e164bef5-363a-4653-b9f4-8844c21d42f8.png)
+
+Las cartas entran perfectamente! Seguro que mi madre va a estar muy contenta con la cajita...
+
+Happy printing!
 
 
 
