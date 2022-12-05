@@ -196,6 +196,38 @@ Como podemos ver, la caja quedó demasiado pequeña :(. No todo iban a ser siemp
 
 Las cartas entran perfectamente! Seguro que mi madre va a estar muy contenta con la cajita...
 
+## Clips para fijar un cable
+
+A la hora de imprimir, utilizo el software [Octoprint](https://octoprint.org/) que ayuda muchísimo para controlar los archivos, visualizar la impresión en tiempo real, etc. Se puede utilizar usando una raspberry PI, pero a día de hoy el stock es muy pequeño y los precios son disparatados. Yo lo utilizo conectando la impresora a mi PC con un cable USB.
+
+Este cable USB es muy molesto: la impresora y el ordenador están en las dos puntas de la mesa y siempre le tengo por ahi danzando. Para colmo, cuando quiero estudiar en el lado de la mesa y está la impresora funcionando, el cable se me cae, se enreda, molesta. UN ASCO.
+
+Gracias al diseño 3d he pensado en diseñar unos cuantos clips para fijar el cable a la mesa. De esta manera, no me molestará más. Vamos a ver cómo lo hemos hecho en Freecad:
+
+### Diseño
+
+La pieza tenía que ser muy simple. Medí el diametro de mi cable con un calibre y me puse manos a la obra. El cable tenía 3.6 mm de diámetro, por lo que diseñé la siguiente pieza en Freecad:
+
+![Screenshot from 2022-12-05 10-40-16](https://user-images.githubusercontent.com/78983070/205604442-fb8536c8-547b-4802-89f9-3726f433dd44.png)
+
+El arco tenía el hueco para que entrara el cable y los dos extremos eran algo más alargados para poder hacer los agujeros para los tornillos. Lo extruimos lateralmente y utilizando dos cilindros de 3mm de diametro y una resta, hicimos los agujeros:
+
+![Screenshot from 2022-12-05 10-41-22](https://user-images.githubusercontent.com/78983070/205604711-9adc0766-53ae-410f-8b1d-efd8f490678b.png)
+
+Ahora, toca imprimirlo y esperar que funcione...
+
+### Impresión
+
+Lo exportamos a STL con Freecad y lo mandamos al slicer Cura. Imprimí 5 piezas y tardó apenas 10 minutos.
+
+### Montaje
+
+Para montarlo, utilicé una herramienta de mano para hacer pequeños agujeros en la mesa que me sirvieran de guía a la hora de atornillar. Utilicé unos tornillos de métrica 3 que tenía por casa. El resultado fue el siguiente:
+
+![image](https://user-images.githubusercontent.com/78983070/205605406-f89299a1-c25f-4e96-9fa2-32a548cc0d4d.png)
+
+Manda hu**** que lo mas ordenado de la mesa ahora sea el cable.
+
 Happy printing!
 
 
