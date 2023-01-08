@@ -115,3 +115,65 @@ Para montarlo, utilicé una herramienta de mano para hacer pequeños agujeros en
 Manda hu**** que lo mas ordenado de la mesa ahora sea el cable.
 
 Happy printing!
+
+## Pegboard de pared: cuelgaherramientas
+
+Compré en Ikea una tabla pegboard para colgar cosas en la pared. Estas tablas se usan en la cocina para colgar especias y recipientes, pero yo queria utilizarlo para ordenar las herramientas de mi habitacion que están todas desperdigadas todo el rato.
+
+![image](https://user-images.githubusercontent.com/78983070/211209666-293a7da3-eee7-41e9-beb3-4d4458c70452.png)
+
+Los accesorios eran bastante caros y decidí que podría ser una buena idea para ordenar la tabla diseñarlos yo mismo e imprimirlos.
+
+### Cuelga destornillador
+
+Utilizo mucho un [juego de destornilladores](https://www.amazon.es/gp/product/B07P39LJDR/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1) que siempre me gusta tener a mano y que estorba mucho por la mesa, por lo que me pareció interesante colgarlo en la tabla. Ojeando Thingiverse buscando algun diseño que pudiera imitar encontré una [colección de diseños](https://www.thingiverse.com/thing:2853261) en la que aparecen unos colgantes que se pueden utilizar como base para colgar literalmente cualquier cosa con dos agujeros en la pared:
+
+![Screenshot from 2023-01-08 18-21-56](https://user-images.githubusercontent.com/78983070/211209970-0a54bb03-b778-4e7d-a2e7-4ce90694d604.png)
+
+Para la pieza y el agarre me he basado en un diseño que utilizo para [colgar mi multímetro](https://www.thingiverse.com/thing:4976705) en el que se utilizan estas pinzas:
+
+![Screenshot from 2023-01-08 18-24-15](https://user-images.githubusercontent.com/78983070/211210056-7e14d4ef-4f02-4c49-8f06-8baee9bc38f0.png)
+
+Los colgantes se clavan en los agujeros de la pieza y despues se clavan en la pieza. El primer paso para crear el soporte del destornillador era recrear esta parte. No solo nos servirá para el cuelgadestornillador, sino que podremos utilizarla de base más adelante para crear más accesorios para la tabla. 
+
+Utilizando un calibre y la pieza del multímetro, medí las dimensiones y las repliqué en un Sketch de freeCAD:
+
+![Screenshot from 2023-01-08 18-28-09](https://user-images.githubusercontent.com/78983070/211210241-a9bc4376-351e-44d8-a35f-7bc54fa14004.png)
+
+Extruí esta pieza los centímetros medidos:
+
+![Screenshot from 2023-01-08 18-30-10](https://user-images.githubusercontent.com/78983070/211210258-0b61e433-7504-46e2-bde0-098d7d4f8bd5.png)
+
+Ahora, teníamos que extruir un bloque que no tuviera los agujeros de abajo y tuviera los huecos arriba para clavar el agarre de los cuelga de thingiverse:
+
+![Screenshot from 2023-01-08 18-31-19](https://user-images.githubusercontent.com/78983070/211210326-7993be66-9d89-479a-a738-b8fdd43334b6.png)
+
+Extruyendo y uniendo ambas piezas, obtenemos el siguiente bloque:
+
+![Screenshot from 2023-01-08 18-32-42](https://user-images.githubusercontent.com/78983070/211210370-1ed70e79-34e8-45c7-af0b-97ea8a69dd8b.png)
+
+Exportamos el bloque a un fichero .step para poder utilizarlo en el diseño del soporte para la caja del destornillador.
+
+La idea será hacer un pequeño bloque más ancho que la caja de destornillador en la que se inserte la caja y se quede de pie, sujeta por unas paredes. Primero, importamos el bloque recientemente creado y ahora, creamos el sketch para las paredes de la pieza. Midiendo la caja del destornillador, me midió 6.5cm x 1.5cm, por lo que realicé el siguiente sketch para las paredes:
+
+![Screenshot from 2023-01-08 18-37-17](https://user-images.githubusercontent.com/78983070/211210597-2d08becc-9b5b-44cc-9d49-55236767f723.png)
+
+Extruyéndolo los centímetros adecuados para crearlo como una pared, junto a la pieza importada:
+
+![Screenshot from 2023-01-08 18-38-48](https://user-images.githubusercontent.com/78983070/211210673-bba79b39-4756-462c-ae9d-d50727f70fc6.png)
+
+Ahora, hacemos otro sketch para crear el suelo, de las dimensiones del exterior de las paredes:
+
+![Screenshot from 2023-01-08 18-39-42](https://user-images.githubusercontent.com/78983070/211210706-098660b8-721e-4012-a2d5-9e4a5d24a968.png)
+
+Extruimos y unimos la pieza:
+
+![Screenshot from 2023-01-08 18-40-24](https://user-images.githubusercontent.com/78983070/211210736-c7b12d3e-f568-4df8-b94a-0d1b6d0ac57a.png)
+
+También la hemos movido un poco para que se junte con el bloque. El resultado, después de imprimirla y acoplarle las pinzas en los agujeros es el siguiente:
+
+![WhatsApp Image 2023-01-08 at 18 42 06](https://user-images.githubusercontent.com/78983070/211210823-2aa69ba8-31bd-4097-9bb8-8e370d225aa8.jpeg)
+
+Como puede apreciarse, se cuelga de maravilla en la pared y la cajita de destornilladores se queda en su posición :)
+
+
