@@ -1,0 +1,1 @@
+En esta página de la wiki vamos a ver el trabajo realizado con la FPGA. Todo este trabajo está realizado en conjunto junto con @camilo_0715
